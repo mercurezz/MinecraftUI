@@ -5,7 +5,7 @@ A Minecraft-styled UI library for Roblox. Gray panels, 2px bevels, pixel font, d
 It is a generic window library: the title, sections and contents are entirely up to you.
 
 ```lua
-local MinecraftUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/USER/minecraft-ui/main/src/init.lua"))()
+local MinecraftUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/mercurezz/MinecraftUI/main/init.lua"))()
 
 local window = MinecraftUI:CreateWindow({ Title = "Your Hub | Main" })
 local main = window:AddSection("Main")
@@ -52,7 +52,7 @@ local MinecraftUI = require(game.ReplicatedStorage.MinecraftUI)
 ## Quick start
 
 ```lua
-local MinecraftUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/USER/minecraft-ui/main/src/init.lua"))()
+local MinecraftUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/mercurezz/MinecraftUI/main/init.lua"))()
 
 local HUB_NAME = "Your Hub"
 
@@ -124,21 +124,3 @@ minecraft-ui/
 
 - [docs/API.md](docs/API.md) — window, section and element reference
 - [docs/THEMING.md](docs/THEMING.md) — colors, sizes and fonts
-
-## Publish to GitHub
-
-```
-cd minecraft-ui
-git init
-git add .
-git commit -m "MinecraftUI 1.0.0"
-git branch -M main
-git remote add origin https://github.com/USER/minecraft-ui.git
-git push -u origin main
-```
-
-Then swap `USER` in the examples for your username. If your default branch is not `main`, update the raw URL too.
-
-## License
-
-MIT
