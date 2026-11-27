@@ -1,0 +1,11 @@
+{
+  "name": "minecraft-ui",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "MinecraftUI": {
+        "$path": "src"
+      }
+    }
+  }
+}
