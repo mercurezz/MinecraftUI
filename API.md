@@ -3,7 +3,7 @@
 All calls use `:` (colon) syntax.
 
 ```lua
-local MinecraftUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/USER/minecraft-ui/main/src/init.lua"))()
+local MinecraftUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/mercurezz/MinecraftUI/main/init.lua"))()
 ```
 
 ---
