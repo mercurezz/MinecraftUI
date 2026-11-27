@@ -3,7 +3,7 @@
 The theme is a plain table exposed as `MinecraftUI.Theme`. Override keys with `MinecraftUI:SetTheme` **before** creating the window and elements — existing widgets keep the colors they were built with.
 
 ```lua
-local MinecraftUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/USER/minecraft-ui/main/src/init.lua"))()
+local MinecraftUI = loadstring(game:HttpGet("https://raw.githubusercontent.com/mercurezz/MinecraftUI/main/init.lua"))()
 
 MinecraftUI:SetTheme({
     Panel       = Color3.fromRGB(30, 30, 38),
